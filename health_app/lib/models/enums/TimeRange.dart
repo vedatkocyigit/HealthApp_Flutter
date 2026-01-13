@@ -1,0 +1,1 @@
+enum TimeRange { week, month }
